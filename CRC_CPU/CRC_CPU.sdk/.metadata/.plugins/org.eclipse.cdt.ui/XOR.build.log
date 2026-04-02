@@ -1,0 +1,8 @@
+21:56:20 **** Auto Build of configuration Debug for project XOR ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+
+21:56:20 Build Finished (took 160ms)
+

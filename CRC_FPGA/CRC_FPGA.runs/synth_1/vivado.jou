@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Wed Apr  1 21:46:06 2026
+# Process ID: 12644
+# Current directory: H:/ENGR446/ENGR446/CRC_FPGA/CRC_FPGA.runs/synth_1
+# Command line: vivado.exe -log crc16.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source crc16.tcl
+# Log file: H:/ENGR446/ENGR446/CRC_FPGA/CRC_FPGA.runs/synth_1/crc16.vds
+# Journal file: H:/ENGR446/ENGR446/CRC_FPGA/CRC_FPGA.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source crc16.tcl -notrace
